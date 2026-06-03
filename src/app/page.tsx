@@ -91,27 +91,27 @@ export default function LandingPage() {
       carouselItems={[
         {
           id: "carousel-1",
-          imageSrc: "http://img.b2bpic.net/free-photo/empty-boardroom-space-within-enterprise-designed-productivity_482257-114714.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/empty-boardroom-space-within-enterprise-designed-productivity_482257-114714.jpg?_wi=1",
           imageAlt: "Modern digital agency workspace with website designs",
         },
         {
           id: "carousel-2",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-man-wearing-white-clothes-using-tablet-close-up_23-2148910217.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-man-wearing-white-clothes-using-tablet-close-up_23-2148910217.jpg?_wi=1",
           imageAlt: "Designer interacting with a holographic website interface",
         },
         {
           id: "carousel-3",
-          imageSrc: "http://img.b2bpic.net/free-photo/smartphone-tablets-laptop-wooden-table_1232-918.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smartphone-tablets-laptop-wooden-table_1232-918.jpg?_wi=1",
           imageAlt: "Multi-device mockup of a responsive business website",
         },
         {
           id: "carousel-4",
-          imageSrc: "http://img.b2bpic.net/free-photo/curvy-blue-wave-lines-background-presentation-backdrop_1017-46750.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/curvy-blue-wave-lines-background-presentation-backdrop_1017-46750.jpg?_wi=1",
           imageAlt: "Abstract visual representing online growth and digital presence",
         },
         {
           id: "carousel-5",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=oy7bpc",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=oy7bpc&_wi=1",
           imageAlt: "3D rendering of trust badges and Nexvora logo",
         },
         {
@@ -448,7 +448,7 @@ export default function LandingPage() {
           tag: "Tech Startup",
           avatarSrc: "http://img.b2bpic.net/free-photo/business-woman-walking-down-stairs-using-phone_1303-31362.jpg",
           avatarAlt: "Sarah J. Avatar",
-          imageSrc: "http://img.b2bpic.net/free-photo/empty-boardroom-space-within-enterprise-designed-productivity_482257-114714.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/empty-boardroom-space-within-enterprise-designed-productivity_482257-114714.jpg?_wi=2",
           imageAlt: "female tech ceo headshot",
         },
         {
@@ -460,7 +460,7 @@ export default function LandingPage() {
           tag: "Restaurant",
           avatarSrc: "http://img.b2bpic.net/free-photo/happy-asian-woman-shows-thumbs-up-approves-likes-smth-good-stands-near-cafe-entrance-give-her_1258-199002.jpg",
           avatarAlt: "Michael R. Avatar",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-man-wearing-white-clothes-using-tablet-close-up_23-2148910217.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-man-wearing-white-clothes-using-tablet-close-up_23-2148910217.jpg?_wi=2",
           imageAlt: "female tech ceo headshot",
         },
         {
@@ -472,7 +472,7 @@ export default function LandingPage() {
           tag: "Healthcare",
           avatarSrc: "http://img.b2bpic.net/free-photo/female-doctor-standing-with-arms-crossed_107420-84765.jpg",
           avatarAlt: "Dr. Emily W. Avatar",
-          imageSrc: "http://img.b2bpic.net/free-photo/smartphone-tablets-laptop-wooden-table_1232-918.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smartphone-tablets-laptop-wooden-table_1232-918.jpg?_wi=2",
           imageAlt: "female tech ceo headshot",
         },
         {
@@ -484,7 +484,7 @@ export default function LandingPage() {
           tag: "Real Estate",
           avatarSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-working-as-real-estate-agent_23-2151064884.jpg",
           avatarAlt: "David K. Avatar",
-          imageSrc: "http://img.b2bpic.net/free-photo/curvy-blue-wave-lines-background-presentation-backdrop_1017-46750.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/curvy-blue-wave-lines-background-presentation-backdrop_1017-46750.jpg?_wi=2",
           imageAlt: "female tech ceo headshot",
         },
         {
@@ -496,7 +496,7 @@ export default function LandingPage() {
           tag: "E-commerce",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-man-going-out-shopping-various-consumer-goods_23-2151669828.jpg",
           avatarAlt: "Jessica L. Avatar",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=oy7bpc",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=oy7bpc&_wi=2",
           imageAlt: "female tech ceo headshot",
         },
       ]}
